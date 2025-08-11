@@ -1,0 +1,113 @@
+.shopcategory-banner{
+    display: block;
+    margin: 30px auto;
+    width: 82%;
+}
+.shopcategory-indexSort{
+    display: flex;
+    margin: 0px 170px;
+    justify-content: space-between;
+    align-items: center;
+}
+.shopcategory-sort{
+    padding: 10px 20px;
+    border-radius: 40px;
+    border: 1px solid #888;
+
+}
+.shopcategory-indexSort p span{
+    font-weight: 600;
+}
+.shopcategory-products{
+    margin:20px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 80px;
+}
+.shopcategory-loadmore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 150px auto;
+    width: 233px;
+    height: 69px;
+    border-radius: 75px;
+    background: #ededed;
+    color:#787878;
+    font-size: 18px;
+    font-weight: 500;
+}
+/* ↓↓↓ Responsive Styles ↓↓↓ */
+
+/* For screen width 1280px and below */
+@media screen and (max-width: 1280px) {
+  .shopcategory-indexSort {
+    margin: 0px 100px;
+  }
+  .shopcategory-products {
+    grid-template-columns: repeat(4, 1fr);
+    margin: 20px 40px;
+    row-gap: 60px;
+  }
+}
+
+/* For screen width 1024px and below */
+@media screen and (max-width: 1024px) {
+  .shopcategory-indexSort {
+    margin: 0px 80px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .shopcategory-products {
+    grid-template-columns: repeat(4, 1fr);
+    margin: 20px 30px;
+    row-gap: 50px;
+  }
+}
+
+/* For screen width 800px and below */
+@media screen and (max-width: 800px) {
+  .shopcategory-indexSort {
+    margin: 0px 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .shopcategory-products {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 20px 30px;
+    row-gap: 40px;
+  }
+}
+
+/* For screen width 500px and below (Mobile view) */
+@media (max-width: 500px) {
+  .shopcategory-indexSort {
+    flex-direction: column;
+    gap: 10px;
+    margin: 0px 20px;
+    align-items: center;
+  }
+
+  .shopcategory-products {
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 20px;
+  }
+
+  .shopcategory-loadmore {
+    margin: 80px auto;
+  }
+}
+@media (max-width: 500px) {
+  .shopcategory-banner {
+    padding-top: 20px;
+    height: auto;
+  }
+
+  .shopcategory-banner img {
+    height: auto;
+    object-fit: contain;
+  }
+}

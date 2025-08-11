@@ -1,0 +1,108 @@
+.new-collection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 100px;
+    margin-top: 100px;
+}
+
+.new-collection h1 {
+    color: #171717;
+    font-size: 50px;
+    font-weight: 600;
+}
+
+.new-collection hr {
+    width: 200px;
+    height: 6px;
+    border-radius: 10px;
+    background: #252525;
+}
+
+.collections {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 items per row for screens >1280px */
+    margin-top: 50px;
+    gap: 30px;
+}
+
+/* 1280px and below: 3 items per row */
+@media (max-width: 1280px) {
+    .new-collection h1 {
+        font-size: 40px;
+    }
+
+    .new-collection hr {
+        width: 160px;
+        height: 4px;
+    }
+
+    .collections {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+}
+
+/* 1024px and below: 2 items per row */
+@media (max-width: 1024px) {
+    .new-collection h1 {
+        font-size: 32px;
+    }
+
+    .new-collection hr {
+        width: 130px;
+        height: 3px;
+    }
+
+    .collections {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* 800px and below: 2 items per row with tighter spacing */
+@media (max-width: 800px) {
+    .new-collection {
+        gap: 10px;
+        margin-top: 60px;
+        margin-bottom: 60px;
+        padding: 0 10px;
+    }
+
+    .new-collection h1 {
+        font-size: 26px;
+    }
+
+    .new-collection hr {
+        width: 100px;
+        height: 2px;
+    }
+
+    .collections {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .collections > * {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+
+/* 500px and below: 1 item per row */
+@media (max-width: 500px) {
+    .new-collection h1 {
+        font-size: 22px;
+    }
+
+    .new-collection hr {
+        width: 80px;
+    }
+
+    .collections {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
