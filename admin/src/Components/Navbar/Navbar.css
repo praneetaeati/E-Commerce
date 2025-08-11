@@ -1,0 +1,84 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 60px;
+  box-shadow: 0 1px 3px -2px #000;
+  margin-bottom: 1px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  width: 180px;
+  transition: width 0.3s ease;
+}
+
+.nav-profile {
+  width: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: width 0.3s ease;
+}
+
+/* ✅ For screens ≤ 1280px */
+@media (max-width: 1280px) {
+  .navbar {
+    padding: 15px 40px;
+  }
+
+  .nav-logo {
+    width: 150px;
+  }
+
+  .nav-profile {
+    width: 55px;
+  }
+}
+
+/* ✅ For screens ≤ 1025px */
+@media (max-width: 1025px) {
+  .navbar {
+    padding: 12px 30px;
+  }
+
+  .nav-logo {
+    width: 130px;
+  }
+
+  .nav-profile {
+    width: 50px;
+  }
+}
+
+/* ✅ For screens ≤ 800px */
+@media (max-width: 800px) {
+  .navbar {
+    padding: 10px 20px;
+  }
+
+  .nav-logo {
+    width: 120px;
+  }
+
+  .nav-profile {
+    width: 45px;
+  }
+}
+
+/* ✅ For screens ≤ 500px */
+@media (max-width: 500px) {
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .nav-logo {
+    width: 100px;
+  }
+
+  .nav-profile {
+    width: 40px;
+  }
+}
